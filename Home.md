@@ -30,11 +30,11 @@ SuperLogger categorizes and organizes log files by date and event type
          #if we should make sure a command is real before logging it
          check-command-exists: false
          #if we should log chat messages
-         chat: true$
+         chat: true
          #if we should log player joins
          join: true
          #if we should log player quits
-         quit: true$
+         quit: true
          #if we should log player kicks
          kick: true
          #if we should log player deaths
@@ -43,7 +43,7 @@ SuperLogger categorizes and organizes log files by date and event type
          failed-connections: true
          #if we should log player IP addresses for events
          player-ip: true
-         #if we should log player UUIDs (note this disables itself on versions lower than 1.7 due to UUIDS not working properly)$
+         #if we should log player UUIDs (note this disables itself on versions lower than 1.7 due to UUIDS not working properly)
          player-uuid: true
          #if we should log the co-ordinates (if applicable) to an event$
          coordinates: true
