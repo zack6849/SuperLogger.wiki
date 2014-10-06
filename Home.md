@@ -20,7 +20,7 @@ SuperLogger categorizes and organizes log files by date and event type
     #If the plugin should automatically download updates
     auto-update: true
     #if we should notify ops when there is an update available and updating is disabled
-    update-notify
+    update-notify: true
     #if we should output extra debug information to the  console
     debug: false
     #standard logging settings
