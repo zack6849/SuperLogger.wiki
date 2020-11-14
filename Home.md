@@ -1,12 +1,12 @@
-#SuperLogger
+# SuperLogger
 
 ***
 
-##Description
+## Description
 SuperLogger is an advanced, highly configurable logging plugin for Minecraft!
 SuperLogger categorizes and organizes log files by date and event type
 
-###Things SuperLogger Logs:
+### Things SuperLogger Logs:
 
 *  Joins
 *  Quits
@@ -16,7 +16,7 @@ SuperLogger categorizes and organizes log files by date and event type
 
 
 
-##Configuration
+## Configuration
     #If the plugin should automatically download updates
     auto-update: true
     #if we should notify ops when there is an update available and updating is disabled
@@ -51,8 +51,8 @@ SuperLogger categorizes and organizes log files by date and event type
     blacklist:
       - 'login'
       - 'register'
-##Permissions
-####All permissions here are given to ***nobody*** by default unless otherwise noted
+## Permissions
+#### All permissions here are given to ***nobody*** by default unless otherwise noted
     superlogger.bypass.connection: permission to bypass connection logging
     superlogger.bypass.chat: permission to bypass chat logging
     superlogger.bypass.death: permission to bypass death logging
@@ -62,16 +62,16 @@ SuperLogger categorizes and organizes log files by date and event type
     superlogger.*: all permissions, the same as superlogger.bypass.* and superlogger.update.notify
 
 
-##Commands
+## Commands
 There aren't many commands, but i may as well document them
 * sl reload:  reloads superlogger's configuration file
 * sl debug:   prints debug information to console, useful for getting help!
 * sl version: shows superlogger version information
 
-##Need help with anything?
+## Need help with anything?
 Have a problem with SuperLogger?    
 Maybe you have a Feature Request?  
 Maybe you just want to talk?  
 Join us on IRC in #zack6849 at irc.esper.net or click [here!](http://webchat.esper.net/?channels=zack6849)
-##Feeling generous?
+## Feeling generous?
 If you appreciated this plugin and feel like throwing a little bit of money my way, there's a donate button on the top of the page, don't have money to donate? maybe ask me about helping test the plugin! you can also download the plugin through [curse](http://www.curse.com/server-mods/minecraft/super-logger), downloads through there give me reward points exchangeable for real money :D
